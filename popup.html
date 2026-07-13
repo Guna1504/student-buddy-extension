@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Student Buddy</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📚 Student Buddy</h1>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="notes">Notes</button>
+      <button class="tab-btn" data-tab="block">Block</button>
+      <button class="tab-btn" data-tab="reminders">Remind</button>
+    </div>
+
+    <!-- NOTES TAB -->
+    <div id="notes" class="tab-content active">
+      <textarea id="noteText" placeholder="Write a quick note..."></textarea>
+      <button id="saveBtn">Save Note</button>
+      <ul id="notesList"></ul>
+    </div>
+
+    <!-- BLOCK SITES TAB -->
+    <div id="block" class="tab-content">
+      <input type="text" id="siteInput" placeholder="e.g. youtube.com">
+      <button id="addSiteBtn">Block Site</button>
+      <ul id="siteList"></ul>
+    </div>
+
+    <!-- REMINDERS TAB -->
+    <div id="reminders" class="tab-content">
+      <input type="text" id="reminderText" placeholder="Assignment name...">
+      <input type="datetime-local" id="reminderTime">
+      <button id="addReminderBtn">Set Reminder</button>
+      <ul id="reminderList"></ul>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
